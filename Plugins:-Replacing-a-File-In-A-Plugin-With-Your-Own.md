@@ -14,21 +14,21 @@ After changing the setting run the game to make sure that it worked (I'm pretty 
 
 ### Replacing The Main Menu
 
-The main menu is loaded from "MainMenu.html". This means _any_ file named MainMenu.html in _any_ plugin is a candidate for the main menu. If there are 2 or more candidates the engine cannot choose which one to use **and fails** (404). This means you need to remove the default main menu to replace it with your own. There are two ways to do this (both are temporary, track progress in [issue#90](https://github.com/martindevans/Heist/issues/90)):
+The main menu is loaded from "MainMenu.html". This means _any_ file named MainMenu.html in _any_ plugin is a candidate for the main menu. If there are 2 or more candidates the engine cannot choose which one to use **and fails** (404). This means you need to remove the default main menu to replace it with your own. There are three ways to do this (1 and 2 are temporary, track progress in [issue#90](https://github.com/martindevans/Heist/issues/90)):
 
-### Ignore the file
+#### Ignore the file
 In the UI plugin \_Config.ini (C:\Users\MY_USERNAME\AppData\Roaming\Epimetheus_Debug\Data\UI\\\_Config.ini) add a line:
 
  > ignore=.*\\MainMenu\.html
 
 This means all files which match this regex in this plugin are not used, now you can put your own MainMenu.html in your own plugin
 
-### Delete the file
+#### Delete the file
 In DataRepositories.xml (C:\Users\MY_USERNAME\AppData\Roaming\Epimetheus_Debug\Data\DataRepositories.xml) there is an entry like this:
 
 ```xml
 <repository protocol="directory" enabled="true" writeable="false">
-  <path><![CDATA[UI]]></path>
+  <path><![CDATA[DefaultPlugins\MainMenu]]></path>
 </repository>
 ```
 
@@ -36,7 +36,7 @@ Update it to look like this:
 
 ```xml
 <repository protocol="directory" enabled="true" writeable="false">
-  <path><![CDATA[UI]]></path>
+  <path><![CDATA[DefaultPlugins\MainMenu]]></path>
   <PostPull>
     <Glob action="delete"><![CDATA[*.\\MainMenu\.html]]></Glob>
   </PostPull>
@@ -45,17 +45,27 @@ Update it to look like this:
 
 This means that after the repository is updated all files and folders (in this repo) which match this regex will be deleted.
 
+#### Delete The Entire Plugin
+
+This is the nuclear option, just remove the plugin from the game.
+
+```xml
+<repository protocol="directory" enabled="true" writeable="false">
+  <path><![CDATA[DefaultPlugins\MainMenu]]></path>
+</repository>
+```
+
+Remove that altogether and there's no longer a MainMenu.
+
 ### Which shall I use?
 
-Option 1 can't really be used for overriding - as soon as the plugin updates your change to the config will be lost (or more likely there will be a merge conflict) - therefore use option 2 for overriding/replacing things. Option 1 is handy to know about though - if you have your plugin in version control it's useful to add a line ignoring the version control folders:
+Option 1 can't really be used for overriding - as soon as the plugin updates your change to the config will be lost (or more likely there will be a merge conflict). Therefore use option 1 or 2 for overriding/replacing things. Use option 2 (PostPull delete of the single file) if you need some bits of the MainMenu plugin to use in your own menu. Use option 3 if you're planning to replace the entire main menu plugin and it's all useless to you.
+
+Option 1 is handy to know about though - if you have your plugin in version control it's useful to add a line ignoring the version control folders:
 
     ignore=(.*\.hg.*)|(.*\.git.*)|(.*\.svn.*)
 
 This way, the engine won't get confused by finding 2 copies of every file (the real one, and it's history in the version control).
-
-##### Why can't I just delete the UI plugin and replace it entirely?
-
-You could, but there's a lot of really useful stuff in there! If you deleted the entire UI plugin you'd have to write a new MainMenu, Lobby, and Javascript ReST API helpers. Sometime I need to separate these bits out into 3 separate plugins ([issue#91](https://github.com/martindevans/Heist/issues/91)).
 
 ## Building A New MainMenu
 
