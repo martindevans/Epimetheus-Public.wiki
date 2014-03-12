@@ -163,3 +163,4 @@ There are two types of confusing:
 In either case, you can contact me for help at:
  - [Steam](http://steamcommunity.com/id/Martindevans)
  - Email (martin@placeholder-software.co.uk)
+ - [Open an issue](https://github.com/martindevans/Epimetheus-Public/issues) for longer/public discussion of problems
