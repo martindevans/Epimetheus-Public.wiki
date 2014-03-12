@@ -38,7 +38,7 @@ Update it to look like this:
 <repository protocol="directory" enabled="true" writeable="false">
   <path><![CDATA[DefaultPlugins\MainMenu]]></path>
   <PostPull>
-    <Glob action="delete"><![CDATA[*.\\MainMenu\.html]]></Glob>
+    <Glob action="delete"><![CDATA[.*MainMenu\.html]]></Glob>
   </PostPull>
 </repository>
 ```
