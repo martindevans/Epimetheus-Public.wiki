@@ -150,6 +150,7 @@ Look at the bottom of [RequireJS](http://localhost:41338/modifications/repositor
      - "epimetheus-scene" interacting with the scene graph when a game is running (be careful with this one, you can really easily annihilate performance). It's generally only needed for debugging stuff.
      - "epimetheus-screens" transitioning screens (main menu, lobby, gameplay, loading etc)
      - "epimetheus-scripts" getting available scripts from plugins
+   - "content-search/Some/Path.ext" searches installed plugins for a file which is at this path. Using this rather than a relative path allows your plugin to in turn have parts of itself replaced with plugins.
 
 ### Help! This Is Very Confusing
 
