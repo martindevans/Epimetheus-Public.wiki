@@ -162,4 +162,4 @@ There are two types of confusing:
 
 In either case, you can contact me for help at:
  - [Steam](http://steamcommunity.com/id/Martindevans)
- - Email (martindevans@gmail.com)
+ - Email (martin@placeholder-software.co.uk)
