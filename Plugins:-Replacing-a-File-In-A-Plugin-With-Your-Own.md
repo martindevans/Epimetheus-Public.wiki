@@ -16,14 +16,14 @@ After changing the setting run the game to make sure that it worked (I'm pretty 
 
 The main menu is loaded from "MainMenu.html". This means _any_ file named MainMenu.html in _any_ plugin is a candidate for the main menu. If there are 2 or more candidates the engine cannot choose which one to use **and fails** (404). This means you need to remove the default main menu to replace it with your own. There are three ways to do this (1 and 2 are temporary, track progress in [issue#90](https://github.com/martindevans/Heist/issues/90)):
 
-#### Ignore the file
+#### Ignore the file (ini)
 In the UI plugin \_Config.ini (C:\Users\MY_USERNAME\AppData\Roaming\Epimetheus_Debug\Data\UI\\\_Config.ini) add a line:
 
  > ignore=.*\\MainMenu\.html
 
 This means all files which match this regex in this plugin are not used, now you can put your own MainMenu.html in your own plugin
 
-#### Delete the file
+#### Ignore the file (xml)
 In DataRepositories.xml (C:\Users\MY_USERNAME\AppData\Roaming\Epimetheus_Debug\Data\DataRepositories.xml) there is an entry like this:
 
 ```xml
@@ -38,12 +38,12 @@ Update it to look like this:
 <repository protocol="directory" enabled="true" writeable="false">
   <path><![CDATA[DefaultPlugins\MainMenu]]></path>
   <PostPull>
-    <Glob action="delete"><![CDATA[.*MainMenu\.html]]></Glob>
+    <Glob action="ignore"><![CDATA[.*MainMenu\.html]]></Glob>
   </PostPull>
 </repository>
 ```
 
-This means that after the repository is updated all files and folders (in this repo) which match this regex will be deleted.
+This means that after the repository is updated all files and folders (in this repo) which match this regex will be ignored by the engine.
 
 #### Delete The Entire Plugin
 
@@ -59,7 +59,7 @@ Remove that altogether and there's no longer a MainMenu.
 
 ### Which shall I use?
 
-Option 1 can't really be used for overriding - as soon as the plugin updates your change to the config will be lost (or more likely there will be a merge conflict). Therefore use option 1 or 2 for overriding/replacing things. Use option 2 (PostPull delete of the single file) if you need some bits of the MainMenu plugin to use in your own menu. Use option 3 if you're planning to replace the entire main menu plugin and it's all useless to you.
+Option 1 can't really be used for overriding - as soon as the plugin updates your change to the config will be lost (or more likely there will be a merge conflict). Use option 2 (PostPull delete of the single file) if you need some bits of the MainMenu plugin to use in your own menu. Use option 3 if you're planning to replace the entire main menu plugin and it's all useless to you.
 
 Option 1 is handy to know about though - if you have your plugin in version control it's useful to add a line ignoring the version control folders:
 
@@ -83,9 +83,9 @@ The current convention (feel free to ignore this convention if you have a better
 </html>
 ```
 
-As you can see this is a completely blank page with just a requirejs script (loaded from a magic path, more on that later) The main.js script path is injected from @Model.mainjs (more on that later too) and everything is generated from the JS. This is awesome for HUDs because it means you can just inject some new plugins and they get put into the page without having to modify the markup (see more in depth thought on this system [here](http://martindevans.me/heist/2014/03/09/Changelog-3/)).
+As you can see this is a completely blank page with just a requirejs script (loaded from a magic src, more on that later) The main.js script path is injected from @Model.mainjs (more on that later too) and everything is generated from the JS. This is awesome for HUDs because it means you can just inject some new plugins and they get put into the page without having to modify the markup (see more in depth thought on this system [here](http://martindevans.me/heist/2014/03/09/Changelog-3/)).
 
-##### Magic Paths?
+##### Magic src?
 
 The engine has a path which loads a specific file from a specific plugin:
 
@@ -116,8 +116,8 @@ Using a query string to inject a model:
 5. Write some module which your main.js can require. This is pretty simple:
 
 ```javascript
-define(["jquery", "domReady!"], function ($, document) {  //requires are put into these variables in order.
-    //Everything defined in this scope is effectively private
+define(["jquery", "domReady!"], function ($, document) {  //dependencies are put into these variables in order specified
+    //Everything defined in this scope is "private"
     function PrivateHelper(element) {
         element.remove();
     }
