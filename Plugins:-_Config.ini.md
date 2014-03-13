@@ -5,3 +5,4 @@ _Config.ini is the only required file in a plugin, it must be in the root direct
 * category (optional) -> A category for this plugin
 * ignorefile (optional) -> The name of a file (relative to the plugin root) which contains a list of regexes. Files which match any regex in the file will be ignored.
 * ignore (optional) -> A regex which makes the engine ignore any file paths it matches. Overwritten by ignorefile so don't bother use both.
+* load (optional) -> A path to a file (exe or dll) which will be loaded into the scripting sandbox and scanned for scripts
