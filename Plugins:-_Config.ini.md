@@ -3,5 +3,4 @@ _Config.ini is the only required file in a plugin, it must be in the root direct
 * id (required) -> A [GUID](http://www.guidgenerator.com/) which uniquely identifies this Plugin
 * author (optional) -> The name of the author of this plugin
 * category (optional) -> A category for this plugin
-* ignore (optional) -> A regex which causes files (which match the regex) to be ignored by the engine
 * ignorefile (optional) -> The name of a file (relative to the plugin root) which contains a list of regexes. Files which match any regex in the file will be ignored.
