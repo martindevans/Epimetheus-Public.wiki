@@ -7,3 +7,19 @@ Scripts are code which the engine loads into itself when the game starts. Script
 #### 2. Content Files
 
 Content is, simply, anything that the engine uses which isn't code. Textures, sound effects, shaders, 3d models and html/css/javascript files for menus. Content is _Opt Out_ - Every file in a plugin is automatically included as content unless you specifically tell the engine to ignore something in the config file.
+
+## Loading A Plugin
+
+Which plugins the engine loads are defined in:
+
+ > C:\Users\**{Username}**\AppData\Roaming\Epimetheus_Debug\data\Plugins.xml
+
+See Plugins: [Plugins.xml](https://github.com/martindevans/Epimetheus-Public/wiki/_new?wiki[name]=Plugins%3A%20Plugins.xml) for an more information about this file.
+
+## Structure Of A Plugin
+
+Every plugin is loaded as a different directory within the directory:
+
+ > C:\Users\**{Username}**\AppData\Roaming\Epimetheus_Debug\data
+
+The name of the directory is the name of the plugin, and thus it follows that two plugins cannot have the same name.
