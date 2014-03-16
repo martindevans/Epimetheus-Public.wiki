@@ -22,4 +22,13 @@ Every plugin is loaded as a different directory within the directory:
 
  > C:\Users\**{Username}**\AppData\Roaming\Epimetheus_Debug\data
 
-The name of the directory is the name of the plugin, and thus it follows that two plugins cannot have the same name.
+The name of the directory is the name of the plugin, and thus two plugins cannot have the same name. In the root of every plugin directory is a config file called _Config.ini which configures plugin metadata. See [Plugins: _Config.ini](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-_Config.ini) for more information about this file.
+
+The only *required* part of a plugin is the config file, everything else is optional and depends upon what your plugin does. Some examples:
+
+ - Building a UI plugin which includes lots of html, css and javascript files?
+  - Structure it like a website with html in the root directory and separate files for css, javascript and images
+ - Build a content plugin with models and shaders?
+  - Split logically independent things up, e.g. have separate folders for each model with subfolders for materials.
+ - Build a scripting plugin with lots of entities
+  - You only have one file (your dll/exe) to worry about, so structure isn't really very important
