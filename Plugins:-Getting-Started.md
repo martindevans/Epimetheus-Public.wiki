@@ -12,7 +12,7 @@ Content is, simply, anything that the engine uses which isn't code. Textures, so
 
 Which plugins the engine loads are defined in:
 
- > C:\Users\**{Username}**\AppData\Roaming\Epimetheus_Debug\data\Plugins.xml
+ > C:\Users\\**{Username}**\AppData\Roaming\Epimetheus_Debug\data\Plugins.xml
 
 See Plugins: [Plugins.xml](https://github.com/martindevans/Epimetheus-Public/wiki/_new?wiki[name]=Plugins%3A%20Plugins.xml) for an more information about this file.
 
