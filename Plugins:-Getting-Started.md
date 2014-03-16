@@ -20,7 +20,7 @@ See Plugins: [Plugins.xml](https://github.com/martindevans/Epimetheus-Public/wik
 
 Every plugin is loaded as a different directory within the directory:
 
- > C:\Users\**{Username}**\AppData\Roaming\Epimetheus_Debug\data
+ > C:\Users\\**{Username}**\AppData\Roaming\Epimetheus_Debug\data
 
 The name of the directory is the name of the plugin, and thus two plugins cannot have the same name. In the root of every plugin directory is a config file called _Config.ini which configures plugin metadata. See [Plugins: _Config.ini](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-_Config.ini) for more information about this file.
 
