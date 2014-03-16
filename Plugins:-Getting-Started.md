@@ -32,3 +32,5 @@ The only *required* part of a plugin is the config file, everything else is opti
   - Split logically independent things up, e.g. have separate folders for each model with subfolders for materials.
  - Build a scripting plugin with lots of entities
   - You only have one file (your dll/exe) to worry about, so structure isn't really very important
+
+Structure is really up to you - use whatever layout you find easiest to develop with.
