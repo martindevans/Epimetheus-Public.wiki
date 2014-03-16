@@ -8,6 +8,12 @@ Scripts are code which the engine loads into itself when the game starts. Script
 
 Content is, simply, anything that the engine uses which isn't code. Textures, sound effects, shaders, 3d models and html/css/javascript files for menus. Content is _Opt Out_ - Every file in a plugin is automatically included as content unless you specifically tell the engine to ignore something in the config file.
 
+Content is split up into two types: Built and Unbuilt.
+
+###### Build Content
+
+###### Unbuilt Content
+
 ## Loading A Plugin
 
 Which plugins the engine loads are defined in:
@@ -34,3 +40,9 @@ The only *required* part of a plugin is the config file, everything else is opti
   - You only have one file (your dll/exe) to worry about, so structure isn't really very important
 
 Structure is really up to you - use whatever layout you find easiest to develop with.
+
+Moving on:
+
+ - Plugins: Getting Started With Scripting
+ - Plugins: Getting Started With Content
+ - Plugins: Getting Started With UI
