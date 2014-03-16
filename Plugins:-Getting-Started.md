@@ -10,9 +10,9 @@ Content is, simply, anything that the engine uses which isn't code. Textures, so
 
 Content is split up into two types: Built and Unbuilt.
 
-###### Build Content
+##### Built Content
 
-###### Unbuilt Content
+##### Unbuilt Content
 
 ## Loading A Plugin
 
