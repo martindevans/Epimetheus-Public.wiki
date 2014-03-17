@@ -3,6 +3,7 @@ So you want to write a new UI for Epimetheus, either a menu screen or an in game
 1. Follow the instructions [here](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-Creating-A-New-Plugin) for creating a new blank plugin.
 2. Create your UI using normal web technology. If you want to test some changes simply restart the game (to reload the content) and load your page up in a browser by navigating to:
 ```http://localhost:41338/modifications/content/**your plugin guid**/**path from root of plugin to page**```
+
 e.g. The default main menu (assuming it is installed) can be found at:
 ```http://localhost:41338/modifications/content/2EACC7FB-C75F-4D18-8B70-6F44FCCEB297/MainMenu.html```
 3. Assuming you have replaced an existing UI (e.g. MainMenu.html) you need to resolve the conflict between the default *MainMenu.html* and your *MainMenu.html*. See [here](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-Replacing-a-File-In-A-Plugin-With-Your-Own) for instructions on how to do this.
