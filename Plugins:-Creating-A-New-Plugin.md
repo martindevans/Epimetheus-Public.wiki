@@ -21,7 +21,7 @@ category=content
 ignorefile=epimetheus.ignore
 ```
 
-Create another file called *epimetheus.ignore*. This serves a similar purpose to ignore files in version control systems - any file which is matched by the regular expressions in this file will be completely ignored by the engine. Each line of the ignore file is a [*regular expression*](http://msdn.microsoft.com/en-us/library/az24scfc\(v=vs.110\).aspx) which is matched against the complete file path. Here's the ignore file I use as a basic template for most plugins:
+4. Create another file called *epimetheus.ignore*. This serves a similar purpose to ignore files in version control systems - any file which is matched by the regular expressions in this file will be completely ignored by the engine. Each line of the ignore file is a [*regular expression*](http://msdn.microsoft.com/en-us/library/az24scfc\(v=vs.110\).aspx) which is matched against the complete file path. Here's the ignore file I use as a basic template for most plugins:
 
 ```
 .*\\.hg.*
