@@ -27,6 +27,7 @@ ignorefile=epimetheus.ignore
 .*\\.hg.*
 .*\\.git.*
 .*\\.svn.*
+.*\\.documentation.*
  ```
 
- This ignores whatever flavour of version control you prefer to keep your projects in.
+ This ignores whatever flavour of version control you prefer to keep your projects in plus a directory (called *.documentation*) to keep development documentation in.
