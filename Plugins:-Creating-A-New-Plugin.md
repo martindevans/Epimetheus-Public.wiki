@@ -11,7 +11,7 @@ Creating a new plugin is very simple:
 3. Put a file called *_Config.ini* in the plugin directory and fill it in
 
 ```
-; Generate a new GUID [here](http://www.guidgenerator.com/)
+; Generate a new GUID at http://www.guidgenerator.com/
 id=########-####-####-####-############
 ; Put your name here
 author=Martin Evans
