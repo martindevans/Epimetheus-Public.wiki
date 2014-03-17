@@ -8,15 +8,25 @@ Creating a new plugin is very simple:
 2. Create a new directory for your plugin, for this example I shall use:
  > C:\Projects\MyPlugin
 
-3. Put a file called *_Config.ini* in the plugin directory and fill it in
+3. Put a file called *_Config.ini* in the plugin directory and fill it in appropriately
 
 ```
 ; Generate a new GUID at http://www.guidgenerator.com/
 id=########-####-####-####-############
 ; Put your name here
-author=Martin Evans
+author=John Smith
 ; This is a human readable category, use whatever you feel appropriate
 category=content
 ; We'll get to what this means in a second
 ignorefile=epimetheus.ignore
 ```
+
+Create another file called *epimetheus.ignore*. This serves a similar purpose to ignore files in version control systems - any file which is matched by the regular expressions in this file will be completely ignored by the engine. Each line of the ignore file is a [*regular expression*](http://msdn.microsoft.com/en-us/library/az24scfc\(v=vs.110\).aspx) which is matched against the complete file path. Here's the ignore file I use as a basic template for most plugins:
+
+```
+.*\\.hg.*
+.*\\.git.*
+.*\\.svn.*
+```
+
+This ignores whatever flavour of version control your prefer to keep your projects in.
