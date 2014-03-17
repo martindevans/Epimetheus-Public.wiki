@@ -38,7 +38,7 @@ ignorefile=epimetheus.ignore
  You should add an entry that looks like this:
  ```
 <repository protocol="directory" enabled="true" writeable="false">
-  <path><![CDATA[C:\\Projects\\MyPlugin]]></path>
+    <path><![CDATA[C:\\Projects\\MyPlugin]]></path>
 </repository>
  ```
 
