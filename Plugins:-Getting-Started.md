@@ -8,11 +8,16 @@ Scripts are code which the engine loads into itself when the game starts. Script
 
 Content is, simply, anything that the engine uses which isn't code. Textures, sound effects, shaders, 3d models and html/css/javascript files for menus. Content is _Opt Out_ - Every file in a plugin is automatically included as content unless you specifically tell the engine to ignore something in the config file.
 
-Content is split up into two types: Built and Unbuilt.
+Content is generally one of two types: Built or Unbuilt. **Built Content** is content which goes through a build stage before being put into a plugin, for example:
+ - Shaders (Compiled and encoded into xnb)
+ - Textures (Converted to DXT and encoded into xnb)
+ - Models (Converted into engine specific model format and encoded into xnb)
+ - Sound Effects (Converted into WAV and encoded into xnb)
 
-##### Built Content
-
-##### Unbuilt Content
+**Unbuilt Content** is content which is included in a plugin "as is", for example:
+ - Images (used in UIs)
+ - HTML/CSS/Javascript (used in UIs)
+ - Any raw data format used by scripts at runtime (e.g. XML/JSON)
 
 ## Loading A Plugin
 
