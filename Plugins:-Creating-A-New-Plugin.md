@@ -36,7 +36,7 @@ ignorefile=epimetheus.ignore
  > C:\Users\MY_USERNAME\AppData\Roaming\Epimetheus\Data\Plugins.xml
 
  You should add an entry that looks like this:
- ```
+ ```xml
 <repository protocol="directory" enabled="true" writeable="false">
     <path><![CDATA[C:\\Projects\\MyPlugin]]></path>
 </repository>
