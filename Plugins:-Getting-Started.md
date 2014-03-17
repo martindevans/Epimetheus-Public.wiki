@@ -50,4 +50,4 @@ Moving on:
 
  - Plugins: Getting Started With Scripting
  - Plugins: Getting Started With Content
- - Plugins: Getting Started With UI
+ - [Plugins: Getting Started With UI](/Plugins:-Getting-Started-With-UI)
