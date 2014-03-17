@@ -8,3 +8,14 @@ Creating a new plugin is very simple:
 2. Create a new directory for your plugin, for this example I shall use:
  > C:\Projects\MyPlugin
 
+3. Put a file called *_Config.ini* in the plugin directory and fill it in
+
+
+ > ; Generate a new GUID [here](http://www.guidgenerator.com/)
+ > id=########-####-####-####-############
+ > ; Put your name here
+ > author=Martin Evans
+ > ; This is a human readable category, use whatever you feel appropriate
+ > category=content
+ > ; We'll get to what this means in a second
+ > ignorefile=epimetheus.ignore
