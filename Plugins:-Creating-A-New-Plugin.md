@@ -43,3 +43,5 @@ ignorefile=epimetheus.ignore
  ```
 
  This means the engine will copy the plugin from a directory on the local machine when it starts, see [Plugins: Plugins.xml](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-Plugins.xml) for more detail on the syntax of this file. For distributing your plugin you will want to host it online and tell the engine to use a different method of fetching it when it loads. Read [Plugins: Distributing Plugins](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-Distributing-Plugins) for more detail.
+
+6. You're done! Any file you put into your plugin directory (which isn't matched by your ignore file) can be accessed by the engine. Remember that if the engine finds two files in different plugins then it cannot decide which to use and there is a conflict, which must be resolved. See [Plugins: Replacing A File In A Plugin With Your Own](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-Replacing-a-File-In-A-Plugin-With-Your-Own) with details on how to resolve this kind of conflict.
