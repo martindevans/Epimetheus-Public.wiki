@@ -10,7 +10,7 @@ Creating a new plugin is very simple:
 
 3. Put a file called *_Config.ini* in the plugin directory and fill it in appropriately
 
-```
+ ```
 ; Generate a new GUID at http://www.guidgenerator.com/
 id=########-####-####-####-############
 ; Put your name here
@@ -19,7 +19,7 @@ author=John Smith
 category=content
 ; We'll get to what this means in a second
 ignorefile=epimetheus.ignore
-```
+ ```
 
 4. Create another file called *epimetheus.ignore*. This serves a similar purpose to ignore files in version control systems - any file which is matched by the regular expressions in this file will be completely ignored by the engine. Each line of the ignore file is a [*regular expression*](http://msdn.microsoft.com/en-us/library/az24scfc\(v=vs.110\).aspx) which is matched against the complete file path. Here's the ignore file I use as a basic template for most plugins:
 
