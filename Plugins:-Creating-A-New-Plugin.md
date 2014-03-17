@@ -34,3 +34,12 @@ ignorefile=epimetheus.ignore
 
 5. Add an entry to Plugins.xml, this will tell the game to load your plugin when the game is run. The file is located at:
  > C:\Users\MY_USERNAME\AppData\Roaming\Epimetheus\Data\Plugins.xml
+
+ You should add an entry that looks like this:
+ ```
+<repository protocol="directory" enabled="true" writeable="false">
+  <path><![CDATA[C:\\Projects\\MyPlugin]]></path>
+</repository>
+ ```
+
+ This means the engine will copy the plugin from a directory on the local machine when it starts. For distributing your plugin you will want to host it online and tell the engine to use a different method of fetching it when it loads. Read [Plugins: Distributing Plugins](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-Distributing-Plugins) for more detail.
