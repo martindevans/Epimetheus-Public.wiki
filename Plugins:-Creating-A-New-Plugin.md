@@ -30,4 +30,7 @@ ignorefile=epimetheus.ignore
 .*\\.documentation.*
  ```
 
- This ignores whatever flavour of version control you prefer to keep your projects in plus a directory (called *.documentation*) to keep development documentation in.
+ This ignores whatever flavour of version control you prefer to keep your projects in plus a directory (called *.documentation*) to keep development notes in.
+
+5. Add an entry to Plugins.xml, this will tell the game to load your plugin when the game is run. The file is located at:
+ > C:\Users\MY_USERNAME\AppData\Roaming\Epimetheus\Data\Plugins.xml
