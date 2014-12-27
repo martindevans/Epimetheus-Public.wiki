@@ -1,11 +1,11 @@
-_Config.ini is the only required file in a plugin, it must be in the root directory of a plugin. An ini file is a very simple key/value file, with the format key=value. If you're developing your plugin in Visual Studio then simply put _Config.ini in the root of your project and set "Build Action" to "None" and "Copy To Output Directory" to "Copy if newer".
+_Config.ini is the only required file in a plugin, it must be in the root directory of a plugin. If you're developing your plugin in Visual Studio then simply put _Config.ini in the root of your project and set "Build Action" to "None" and "Copy To Output Directory" to "Copy if newer".
 
-## Required
+## Required Keys
 
  - id
   - A [GUID](http://www.guidgenerator.com/) which uniquely identifies this Plugin
 
-## Optional
+## Optional Keys
 
  - author
   - The name of the author of this plugin
