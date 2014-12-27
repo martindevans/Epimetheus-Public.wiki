@@ -12,7 +12,7 @@ _Config.ini is the only required file in a plugin, it must be in the root direct
  - category
   - A category for this plugin
  - ignorefile
-  - The name of a file (relative to the plugin root) which contains a list of regexes. Files which match any regex in the file will be ignored.
+  - The name of a file (relative to the plugin root) which contains a list of regexes. Files which match any regex in the file will be completely ignored by the engine.
  - ignore
   - A regex which makes the engine ignore any file paths it matches. Overwritten by ignorefile so don't use both!
  - load
