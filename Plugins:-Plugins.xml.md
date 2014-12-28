@@ -38,6 +38,8 @@ Indicates if this directory is writeable by the engine. For most plugins this sh
 
 ### Path (element)
 
-The path to get the plugin from. For example:
+The path to get the plugin from. due to the nature of paths and URLs it's often useful to put CDATA in this section, For example:
 
-```<path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\deathmatch-gamemode\Deathmatch Gamemode\bin\x86\Release]]></path>```
+```<path><![CDATA[C:\Users\Username\Documents\PluginsDevelopment\deathmatch-gamemode\\bin\x86\Release]]></path>```
+
+## PostPull (element)
