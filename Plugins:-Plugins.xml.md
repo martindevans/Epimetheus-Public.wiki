@@ -41,7 +41,15 @@ Indicates if this directory is writeable by the engine. For most plugins this sh
 The path to get the plugin from. due to the nature of paths and URLs it's often useful to put CDATA in this section, For example:
 
 ```
-<path><![CDATA[C:\Users\Username\Documents\PluginsDevelopment\deathmatch-gamemode\\bin\x86\Release]]></path>
+<path><![CDATA[C:\Users\Username\Documents\PluginsDevelopment\deathmatch-gamemode\bin\x86\Release]]></path>
 ```
 
 ## PostPull (element)
+
+This is an optional element with a list of things to do after the engine has completed "pulling" (i.e. getting a plugin from wherever specified).
+
+### Metadata (element)
+
+This allows you to change metadata associated with a plugin. The initial metadata associated with a plugin is all the data in [_Config.ini](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-_Config.ini) and is set by the plugin author. A metadata element looks like this:
+
+```<Metadata action="\*{What To Do}\*" key="\*{Key To Do It To}\*">\*{Value}\*</Metadata>```
