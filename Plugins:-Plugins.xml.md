@@ -17,17 +17,13 @@ To install a new mod you just have to place an entry into this file, when the ga
 This tells the engine *how* to load the plugin, there are four options:
 
 ##### Directory
-
 Copy from another directory on the same computer. This is very useful for plugin development (copy the build directory of your plugin).
 
 ##### Http-Zip
-
 Download a zip file from a URL and unzip it. This is the normal way to distribute plugins.
 
 ##### Bitbucket
-
 Pull the given bitbucket project, or if Mercurial is not installed on the PC use Http-Zip to download the project.
 
 ##### Hg
-
 Mercurial pull the project from a URL. Requires Mercurial installed on the PC.
