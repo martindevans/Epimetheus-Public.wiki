@@ -52,4 +52,6 @@ This is an optional element with a list of things to do after the engine has com
 
 This allows you to change metadata associated with a plugin. The initial metadata associated with a plugin is all the data in [_Config.ini](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-_Config.ini) and is set by the plugin author. A metadata element looks like this:
 
-```<Metadata action="\*{What To Do}\*" key="\*{Key To Do It To}\*">\*{Value}\*</Metadata>```
+```
+<Metadata action="\*{What To Do}\*" key="\*{Key To Do It To}\*">\*{Value}\*</Metadata>
+```
