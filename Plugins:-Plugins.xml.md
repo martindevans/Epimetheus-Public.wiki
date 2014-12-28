@@ -46,7 +46,7 @@ The path to get the plugin from. due to the nature of paths and URLs it's often 
 
 ## PostPull (element)
 
-This is an optional element with a list of things to do after the engine has completed "pulling" (i.e. getting a plugin from wherever specified).
+This is an optional element with a list of things to do after the engine has completed "pulling" (i.e. getting a plugin from wherever specified). It has two kinds of child elements, *Metadata* and *Regex*.
 
 ### Metadata (element)
 
@@ -60,3 +60,5 @@ The three possible actions are:
  - *Set*, Set the key to the given value
  - *Add*, Add a new key, and set it to the given value. If the key already exists does nothing.
  - *Delete*, Delete the given key.
+
+### Regex
