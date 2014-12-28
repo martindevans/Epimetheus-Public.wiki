@@ -55,3 +55,8 @@ This allows you to change metadata associated with a plugin. The initial metadat
 ```
 <Metadata action="{What To Do}" key="{Key To Do It To}">{Value}</Metadata>
 ```
+
+The four possible actions are:
+ - *Set*, Set the key to the given value
+ - *Add*, Add a new key, and set it to the given value. Does nothing if the key already exists.
+ - *Delete*, Delete the given key.
