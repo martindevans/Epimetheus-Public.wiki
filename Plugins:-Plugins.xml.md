@@ -62,3 +62,73 @@ The three possible actions are:
  - *Delete*, Delete the given key.
 
 ### Regex
+
+This allows you to match files in the plugin using a [regular expression](http://msdn.microsoft.com/en-us/library/az24scfc.aspx) and then take actions on the files matched. A Regex element looks like (the CDATA is not strictly necessary here, but putting XML escaping inside an regular expression is just horrible):
+
+```
+<Regex action="{What To Do}"><![CDATA[{Regular Expression}]]></Regex>
+```
+
+There are two possible actions:
+ - *Delete*, delete all matched files and directories
+ - *Ignore*, ignores all matched files and directories
+
+## Example
+
+Here is an example Plugins.xml taken from my computer:
+
+```
+<plugins>
+  <!-- User interface -->
+  <plugin protocol="directory" enabled="True" writeable="False">
+    <path><![CDATA[UI]]></path>
+  </plugin>
+  <plugin protocol="directory" enabled="True" writeable="False">
+    <path><![CDATA[DefaultPlugins\Lobby]]></path>
+  </plugin>
+  <plugin protocol="directory" enabled="True" writeable="False">
+    <path><![CDATA[DefaultPlugins\MainMenu]]></path>
+  </plugin>
+  <plugin protocol="directory" enabled="True" writeable="False">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\Base-GameUI]]></path>
+    <PostPull>
+      <Regex action="delete"><![CDATA[.*\\.hg.*]]></Regex>
+      <Regex action="delete"><![CDATA[.*\\.git.*]]></Regex>
+    </PostPull>
+  </plugin>
+  
+  <!-- Gamemodes -->
+  <!--<plugin protocol="directory" enabled="True" writeable="False" name="construct-gamemode">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\construct-gamemode\Construct Gamemode\bin\Release]]></path>
+  </plugin>-->
+  <plugin protocol="directory" enabled="True" writeable="False" name="deathmatch-gamemode">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\deathmatch-gamemode\Deathmatch Gamemode\bin\x86\Release]]></path>
+  </plugin>
+  <!--<plugin protocol="directory" enabled="True" writeable="False" name="heist-gamemode">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\heist-gamemode\heist-Gamemode\bin\x86\Release]]></path>
+  </plugin>-->
+  
+  <!-- Worlds -->
+  <!--<plugin protocol="directory" enabled="True" writeable="False" name="City1">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\City1\City1\bin\Release]]></path>
+  </plugin>-->
+  <!--<plugin protocol="directory" enabled="True" writeable="False" name="Heist Tutorial">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\HeistTutorial\HeistTutorial\bin\x86\Release]]></path>
+  </plugin>-->
+  <!--<plugin protocol="directory" enabled="True" writeable="False" name="Base-TrainGeneration">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\Base-TrainGeneration\Base-TrainGeneration\bin\Release]]></path>
+  </plugin>-->
+  
+  <!-- Content -->
+  <plugin protocol="directory" enabled="True" writeable="False">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\Default-Shaders\ContentBuilderGame\bin\x86\Release]]></path>
+  </plugin>
+  <plugin protocol="directory" enabled="True" writeable="False">
+    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\Default-Music]]></path>
+    <PostPull>
+      <Regex action="delete"><![CDATA[.*\\.hg.*]]></Regex>
+      <Regex action="delete"><![CDATA[.*\\.git.*]]></Regex>
+    </PostPull>
+  </plugin>
+</plugins>
+```
