@@ -98,37 +98,13 @@ Here is an example Plugins.xml taken from my computer:
   </plugin>
   
   <!-- Gamemodes -->
-  <!--<plugin protocol="directory" enabled="True" writeable="False" name="construct-gamemode">
-    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\construct-gamemode\Construct Gamemode\bin\Release]]></path>
-  </plugin>-->
   <plugin protocol="directory" enabled="True" writeable="False" name="deathmatch-gamemode">
     <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\deathmatch-gamemode\Deathmatch Gamemode\bin\x86\Release]]></path>
   </plugin>
-  <!--<plugin protocol="directory" enabled="True" writeable="False" name="heist-gamemode">
-    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\heist-gamemode\heist-Gamemode\bin\x86\Release]]></path>
-  </plugin>-->
-  
-  <!-- Worlds -->
-  <!--<plugin protocol="directory" enabled="True" writeable="False" name="City1">
-    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\City1\City1\bin\Release]]></path>
-  </plugin>-->
-  <!--<plugin protocol="directory" enabled="True" writeable="False" name="Heist Tutorial">
-    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\HeistTutorial\HeistTutorial\bin\x86\Release]]></path>
-  </plugin>-->
-  <!--<plugin protocol="directory" enabled="True" writeable="False" name="Base-TrainGeneration">
-    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\Base-TrainGeneration\Base-TrainGeneration\bin\Release]]></path>
-  </plugin>-->
   
   <!-- Content -->
   <plugin protocol="directory" enabled="True" writeable="False">
     <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\Default-Shaders\ContentBuilderGame\bin\x86\Release]]></path>
-  </plugin>
-  <plugin protocol="directory" enabled="True" writeable="False">
-    <path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\Default-Music]]></path>
-    <PostPull>
-      <Regex action="delete"><![CDATA[.*\\.hg.*]]></Regex>
-      <Regex action="delete"><![CDATA[.*\\.git.*]]></Regex>
-    </PostPull>
   </plugin>
 </plugins>
 ```
