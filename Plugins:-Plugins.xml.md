@@ -6,7 +6,7 @@ To install a new mod you just have to place an entry into this file, when the ga
 
 ```
 <plugins>
-  <plugin protocol="\\*{How To Load The Plugin}\\*" enabled="True | False" writeable="True | False">
+  <plugin protocol="{How To Load The Plugin}" enabled="True | False" writeable="True | False">
     <path>{Where To Get The Plugin From}</path>
   </plugin>
 </plugins>
@@ -53,5 +53,5 @@ This is an optional element with a list of things to do after the engine has com
 This allows you to change metadata associated with a plugin. The initial metadata associated with a plugin is all the data in [_Config.ini](https://github.com/martindevans/Epimetheus-Public/wiki/Plugins:-_Config.ini) and is set by the plugin author. A metadata element looks like this:
 
 ```
-<Metadata action="\*{What To Do}\*" key="\*{Key To Do It To}\*">\*{Value}\*</Metadata>
+<Metadata action="{What To Do}" key="{Key To Do It To}">{Value}</Metadata>
 ```
