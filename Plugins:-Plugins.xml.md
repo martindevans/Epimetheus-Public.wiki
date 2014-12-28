@@ -12,7 +12,7 @@ To install a new mod you just have to place an entry into this file, when the ga
 </plugins>
 ```
 
-### Protocol
+### Protocol (attribute)
 
 This tells the engine *how* to load the plugin, there are four options:
 
@@ -27,3 +27,17 @@ Pull the given bitbucket project, or if Mercurial is not installed on the PC use
 
 ##### Hg
 Mercurial pull the project from a URL. Requires Mercurial installed on the PC.
+
+### Enabled (attribute)
+
+This simply tells the engine if the plugin is enabled. If this is set to False then the plugin is still listed in menus, but it is not loaded and will have no effect on the game.
+
+### Writeable (attribute)
+
+Indicates if this directory is writeable by the engine. For most plugins this should be false.
+
+### Path (element)
+
+The path to get the plugin from. For example:
+
+```<path><![CDATA[\\MARTIN-PC\Users\Martin\Documents\Heist2\deathmatch-gamemode\Deathmatch Gamemode\bin\x86\Release]]></path>```
