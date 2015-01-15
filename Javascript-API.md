@@ -9,7 +9,6 @@ The engine hosts a web server with a ReST API for various operations (e.g. loadi
     });
 
 ## epimetheus-base
-
 Basic game and API related operations.
 
 ##### BaseAddress
