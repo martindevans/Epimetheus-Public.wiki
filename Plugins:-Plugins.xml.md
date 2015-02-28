@@ -73,6 +73,16 @@ There are two possible actions:
  - *Delete*, delete all matched files and directories
  - *Ignore*, ignores all matched files and directories
 
+### Unzip
+
+This unzips a given file into the directory.
+
+```
+<Unzip file="something.zip" directory="directoryName"></Unzip>
+```
+
+This will unzip something.zip into a directory called *directoryName*. The directory attribute is optional, and if it is not supplied the zip will be unzipped into the root of this repository.
+
 ## Example
 
 Here is an example Plugins.xml taken from my computer:
