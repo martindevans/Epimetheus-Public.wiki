@@ -10,15 +10,15 @@ All elements share certain common properties
  - MinWidth
  	- Numeric value indicating the minimum width of this element (default: 0)
  - MaxWidth
-  	- Numeric value indicating the maximum width of this element (default: PositiveInfinity)
+	- Numeric value indicating the maximum width of this element (default: PositiveInfinity)
  - PreferredWidth
-        - The starting width of this element when layout begins (default: Average(MinWidth, MaxWidth))
+	- The starting width of this element when layout begins (default: Average(MinWidth, MaxWidth))
  - MinHeight
   	- Numeric value indicating the minimum height of this element (default: 0)
  - MaxHeight
 	- Numeric value indicating the maximum height of this element (default: PositiveInfinity)
  - PreferredHeight
-        - The starting height of this element when layout begins (default: Average(MinWidth, MaxWidth))
+	- The starting height of this element when layout begins (default: Average(MinWidth, MaxWidth))
  - Margin
  	- Empty space which is always included around this element, has 4 child properties
  	- Left
@@ -58,7 +58,3 @@ Stacks facades in order
  		
 ## Spacer
 Creates empty space between elements
-
-### Properties
- - MinWidth
- 	Numeric value indicating the minimum width of this element
